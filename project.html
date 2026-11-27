@@ -325,6 +325,31 @@
   })();
 </script>
 
+<!-- ===== BLACK FRIDAY BANNER: START (safe to delete this whole block; hides itself from 1 Dec 2026) ===== -->
+<style>
+  .bf-banner{display:block;background:#FF1493;color:#111111;text-align:center;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:14px;line-height:1.35;padding:10px 16px;text-decoration:none;position:relative;z-index:55;}
+  .bf-banner:hover{text-decoration:underline;}
+  body.bf-fixed .bf-banner{position:fixed;top:0;left:0;right:0;}
+  body.bf-fixed > header{top:var(--bf-h,0px);}
+  body.bf-fixed .fixed-logo{top:calc(22px + var(--bf-h,0px));}
+  body.bf-fixed .fixed-nav{top:calc(28px + var(--bf-h,0px));}
+  @media (max-width:720px){ body.bf-fixed .fixed-nav{top:calc(64px + var(--bf-h,0px));} }
+  @media (max-width:720px){ .bf-banner{font-size:12px;padding:8px 12px;} }
+</style>
+<a class="bf-banner" id="bfBanner" href="/pricing#christmas-set">Black Friday · Christmas Table Set from 495 kr · Orders until Monday 30 November →</a>
+<script>
+  (function(){
+    var b=document.getElementById('bfBanner'); if(!b) return;
+    if(Date.now() >= Date.parse('2026-11-30T23:00:00Z')){ b.remove(); return; } /* 1 Dec 2026 00:00 Copenhagen */
+    if(document.getElementById('preloaderBg')){ /* home page: fixed header */
+      document.body.classList.add('bf-fixed');
+      var set=function(){ document.body.style.setProperty('--bf-h', b.offsetHeight+'px'); };
+      set(); window.addEventListener('resize', set);
+    }
+  })();
+</script>
+<!-- ===== BLACK FRIDAY BANNER: END ===== -->
+
 <header>
   <a href="/" class="logo u-link">
     <img decoding="async" width="633" height="203" src="/images/daysign-logo.png" alt="Daysign">
