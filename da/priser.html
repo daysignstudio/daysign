@@ -626,22 +626,28 @@
   })();
 </script>
 
-<!-- ===== BLACK FRIDAY BANNER: START (safe to delete this whole block; hides itself from 1 Dec 2026) ===== -->
+<!-- ===== BLACK FRIDAY BANNER: START (Black Friday until 30 Nov, then Christmas offer until xmasEnd; safe to delete this whole block) ===== -->
 <style>
   .bf-banner{display:block;background:#FF1493;color:#111111;text-align:center;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:14px;line-height:1.35;padding:10px 16px;text-decoration:none;position:relative;z-index:55;}
   .bf-banner:hover{text-decoration:underline;}
+  .bf-banner [data-phase="xmas"]{display:none;}
+  .bf-banner.is-xmas [data-phase="bf"]{display:none;}
+  .bf-banner.is-xmas [data-phase="xmas"]{display:inline;}
   body.bf-fixed .bf-banner{position:fixed;top:0;left:0;right:0;}
   body.bf-fixed > header{top:var(--bf-h,0px);}
   body.bf-fixed .fixed-logo{top:calc(22px + var(--bf-h,0px));}
   body.bf-fixed .fixed-nav{top:calc(28px + var(--bf-h,0px));}
-  @media (max-width:720px){ body.bf-fixed .fixed-nav{top:calc(64px + var(--bf-h,0px));} }
-  @media (max-width:720px){ .bf-banner{font-size:12px;padding:8px 12px;} }
+  @media (max-width:720px){ .bf-banner{font-size:12px;padding:8px 12px;} body.bf-fixed .fixed-nav{top:calc(64px + var(--bf-h,0px));} }
 </style>
-<a class="bf-banner" id="bfBanner" href="/da/priser#christmas-set">Black Friday · Julebordsæt fra 495 kr · Bestil senest mandag 30. november →</a>
+<a class="bf-banner" id="bfBanner" href="/da/priser#christmas-set"><span data-phase="bf">Black Friday · Julebordsæt fra 495 kr · Bestil senest mandag 30. november →</span><span data-phase="xmas">Kun i december · Julebordsættet · Bestil senest 15. december →</span></a>
 <script>
   (function(){
+    var bfEnd   = Date.parse('2026-11-30T23:00:00Z'); /* Black Friday ends: 1 Dec 2026 00:00 Copenhagen */
+    var xmasEnd = Date.parse('2026-12-15T23:00:00Z'); /* Christmas offer ends: 16 Dec 2026 00:00 Copenhagen (last order day 15 Dec) */
     var b=document.getElementById('bfBanner'); if(!b) return;
-    if(Date.now() >= Date.parse('2026-11-30T23:00:00Z')){ b.remove(); return; } /* 1 Dec 2026 00:00 Copenhagen */
+    var now=Date.now();
+    if(now >= xmasEnd){ b.remove(); return; }
+    if(now >= bfEnd){ b.classList.add('is-xmas'); }
     if(document.getElementById('preloaderBg')){ /* home page: fixed header */
       document.body.classList.add('bf-fixed');
       var set=function(){ document.body.style.setProperty('--bf-h', b.offsetHeight+'px'); };
@@ -732,10 +738,13 @@
 <p class="price-footnote">2 rettelsesrunder inkluderet · Ekstra runder mod timepris · Tidsplan aftales inden start</p>
 
 
-<!-- ===== BLACK FRIDAY BLOCK: START (safe to delete this whole block; hides itself from 1 Dec 2026) ===== -->
+<!-- ===== BLACK FRIDAY BLOCK: START (Black Friday until 30 Nov, then Christmas offer until xmasEnd; safe to delete this whole block) ===== -->
 <section class="bf-block" id="christmas-set">
   <style>
     .bf-block{background:#FF1493;color:#111111;padding:56px clamp(20px,5vw,60px) 60px;margin:0 0 60px;scroll-margin-top:60px;}
+    .bf-block [data-phase="xmas"]{display:none;}
+    .bf-block.is-xmas [data-phase="bf"]{display:none;}
+    .bf-block.is-xmas [data-phase="xmas"]{display:block;}
     .bf-pill{display:inline-block;background:#ffffff;color:#111111;font-size:12px;font-weight:700;letter-spacing:.04em;padding:8px 14px;border-radius:999px;margin-bottom:22px;}
     .bf-block h2{color:#ffffff;font-size:clamp(32px,4.4vw,56px);font-weight:800;letter-spacing:-0.02em;line-height:1.05;margin:0 0 16px;}
     .bf-intro{font-size:17px;line-height:1.55;max-width:620px;margin:0 0 34px;}
@@ -757,22 +766,48 @@
     .bf-btn.outline{background:transparent;color:#111111;}
     @media (max-width:820px){ .bf-cards{grid-template-columns:1fr;} .bf-pill{font-size:11px;border-radius:14px;} }
   </style>
-  <span class="bf-pill">Kun Black Friday · Bestil senest mandag 30. november</span>
-  <h2>Julebordsættet.</h2>
-  <p class="bf-intro">Alle gæster får en plads. Giv nu hver plads et navn. Vores juledesign, personliggjort med jeres gæsters navne og trykt i hånden i København.</p>
-  <div class="bf-cards">
-    <div class="bf-card white"><span class="bf-label">Klassisk · 8 gæster</span><span class="bf-price">495 kr</span><span class="bf-text">Et foldet bordkort, der står på tallerkenen.</span><span class="bf-small">+ 45 kr pr. ekstra gæst</span></div>
-    <div class="bf-card yellow"><span class="bf-label">Legende · 8 gæster</span><span class="bf-price">800 kr</span><span class="bf-text">Et bordkort, der bliver til julepynt, med et bånd, så det kan hænge på juletræet efter middagen.</span><span class="bf-small">+ 90 kr pr. ekstra gæst</span></div>
-    <div class="bf-card black"><span class="bf-label">UK · print selv</span><span class="bf-price">fra £25</span><span class="bf-text">Jeres personlige design som trykklar fil. Klassisk £25, Legende £39.</span><span class="bf-small">+ £3 / £5 pr. ekstra gæst</span></div>
+
+  <!-- Black Friday version (until 30 November) -->
+  <div data-phase="bf">
+    <span class="bf-pill">Kun Black Friday · Bestil senest mandag 30. november</span>
+    <h2>Julebordsættet.</h2>
+    <p class="bf-intro">Alle gæster får en plads. Giv nu hver plads et navn. Vores juledesign, personliggjort med jeres gæsters navne og trykt i hånden i København.</p>
+    <div class="bf-cards">
+      <div class="bf-card white"><span class="bf-label">Klassisk · 8 gæster</span><span class="bf-price">495 kr</span><span class="bf-text">Et foldet bordkort, der står på tallerkenen.</span><span class="bf-small">+ 45 kr pr. ekstra gæst</span></div>
+      <div class="bf-card yellow"><span class="bf-label">Legende · 8 gæster</span><span class="bf-price">800 kr</span><span class="bf-text">Et bordkort, der bliver til julepynt, med et bånd, så det kan hænge på juletræet efter middagen.</span><span class="bf-small">+ 90 kr pr. ekstra gæst</span></div>
+      <div class="bf-card black"><span class="bf-label">UK · print selv</span><span class="bf-price">fra £25</span><span class="bf-text">Jeres personlige design som trykklar fil. Klassisk £25, Legende £39.</span><span class="bf-small">+ £3 / £5 pr. ekstra gæst</span></div>
+    </div>
+    <p class="bf-bonus">Bestil senest mandag, så får I et matchende menukort i samme stil med. Gratis.</p>
+    <p class="bf-note">Fra 1. december: Klassisk 695 kr, Legende 995 kr · 1 runde små rettelser · Afhentning i København eller sendt med posten · Vil I have noget helt unikt? Se pakkerne ovenfor.</p>
   </div>
-  <p class="bf-bonus">Bestil senest mandag, så får I et matchende menukort i samme stil med. Gratis.</p>
-  <p class="bf-note">1 runde små rettelser · Afhentning i København eller sendt med posten · Vil I have noget helt unikt? Se pakkerne ovenfor.</p>
+
+  <!-- Christmas version (1 December until xmasEnd) -->
+  <div data-phase="xmas">
+    <span class="bf-pill">Kun i december · Bestil senest 15. december</span>
+    <h2>Julebordsættet.</h2>
+    <p class="bf-intro">Alle gæster får en plads. Giv nu hver plads et navn. Vores juledesign, personliggjort med jeres gæsters navne og trykt i hånden i København.</p>
+    <div class="bf-cards">
+      <div class="bf-card white"><span class="bf-label">Klassisk · 8 gæster</span><span class="bf-price">695 kr</span><span class="bf-text">Et foldet bordkort, der står på tallerkenen.</span><span class="bf-small">+ 65 kr pr. ekstra gæst</span></div>
+      <div class="bf-card yellow"><span class="bf-label">Legende · 8 gæster</span><span class="bf-price">995 kr</span><span class="bf-text">Et bordkort, der bliver til julepynt, med et bånd, så det kan hænge på juletræet efter middagen.</span><span class="bf-small">+ 120 kr pr. ekstra gæst</span></div>
+      <div class="bf-card black"><span class="bf-label">UK · print selv</span><span class="bf-price">fra £35</span><span class="bf-text">Jeres personlige design som trykklar fil.</span><span class="bf-small">Ekstra gæster efter aftale</span></div>
+    </div>
+    <p class="bf-bonus">Tilføj et matchende menukort i samme stil for 175 kr.</p>
+    <p class="bf-note">1 runde små rettelser · Afhentning i København eller sendt med posten · Sidste bestillingsdag: 15. december · Vil I have noget helt unikt? Se pakkerne ovenfor.</p>
+  </div>
+
   <div class="bf-btns">
     <a class="bf-btn solid" href="https://ig.me/m/itsdaysign" target="_blank" rel="noopener">Bestil via Instagram</a>
     <a class="bf-btn outline" href="mailto:hello@daysign.studio?subject=Christmas%20Table%20Set">Bestil via e-mail</a>
   </div>
   <script>
-    (function(){ if(Date.now() >= Date.parse('2026-11-30T23:00:00Z')){ var s=document.getElementById('christmas-set'); if(s) s.remove(); } })();
+    (function(){
+      var bfEnd   = Date.parse('2026-11-30T23:00:00Z'); /* 1 Dec 2026 00:00 Copenhagen */
+      var xmasEnd = Date.parse('2026-12-15T23:00:00Z'); /* 16 Dec 2026 00:00 Copenhagen: last order day is 15 December */
+      var s=document.getElementById('christmas-set'); if(!s) return;
+      var now=Date.now();
+      if(now >= xmasEnd){ s.remove(); return; }
+      if(now >= bfEnd){ s.classList.add('is-xmas'); }
+    })();
   </script>
 </section>
 <!-- ===== BLACK FRIDAY BLOCK: END ===== -->

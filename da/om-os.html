@@ -416,22 +416,28 @@
   })();
 </script>
 
-<!-- ===== BLACK FRIDAY BANNER: START (safe to delete this whole block; hides itself from 1 Dec 2026) ===== -->
+<!-- ===== BLACK FRIDAY BANNER: START (Black Friday until 30 Nov, then Christmas offer until xmasEnd; safe to delete this whole block) ===== -->
 <style>
   .bf-banner{display:block;background:#FF1493;color:#111111;text-align:center;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:14px;line-height:1.35;padding:10px 16px;text-decoration:none;position:relative;z-index:55;}
   .bf-banner:hover{text-decoration:underline;}
+  .bf-banner [data-phase="xmas"]{display:none;}
+  .bf-banner.is-xmas [data-phase="bf"]{display:none;}
+  .bf-banner.is-xmas [data-phase="xmas"]{display:inline;}
   body.bf-fixed .bf-banner{position:fixed;top:0;left:0;right:0;}
   body.bf-fixed > header{top:var(--bf-h,0px);}
   body.bf-fixed .fixed-logo{top:calc(22px + var(--bf-h,0px));}
   body.bf-fixed .fixed-nav{top:calc(28px + var(--bf-h,0px));}
-  @media (max-width:720px){ body.bf-fixed .fixed-nav{top:calc(64px + var(--bf-h,0px));} }
-  @media (max-width:720px){ .bf-banner{font-size:12px;padding:8px 12px;} }
+  @media (max-width:720px){ .bf-banner{font-size:12px;padding:8px 12px;} body.bf-fixed .fixed-nav{top:calc(64px + var(--bf-h,0px));} }
 </style>
-<a class="bf-banner" id="bfBanner" href="/da/priser#christmas-set">Black Friday · Julebordsæt fra 495 kr · Bestil senest mandag 30. november →</a>
+<a class="bf-banner" id="bfBanner" href="/da/priser#christmas-set"><span data-phase="bf">Black Friday · Julebordsæt fra 495 kr · Bestil senest mandag 30. november →</span><span data-phase="xmas">Kun i december · Julebordsættet · Bestil senest 15. december →</span></a>
 <script>
   (function(){
+    var bfEnd   = Date.parse('2026-11-30T23:00:00Z'); /* Black Friday ends: 1 Dec 2026 00:00 Copenhagen */
+    var xmasEnd = Date.parse('2026-12-15T23:00:00Z'); /* Christmas offer ends: 16 Dec 2026 00:00 Copenhagen (last order day 15 Dec) */
     var b=document.getElementById('bfBanner'); if(!b) return;
-    if(Date.now() >= Date.parse('2026-11-30T23:00:00Z')){ b.remove(); return; } /* 1 Dec 2026 00:00 Copenhagen */
+    var now=Date.now();
+    if(now >= xmasEnd){ b.remove(); return; }
+    if(now >= bfEnd){ b.classList.add('is-xmas'); }
     if(document.getElementById('preloaderBg')){ /* home page: fixed header */
       document.body.classList.add('bf-fixed');
       var set=function(){ document.body.style.setProperty('--bf-h', b.offsetHeight+'px'); };
