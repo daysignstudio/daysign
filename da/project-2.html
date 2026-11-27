@@ -334,11 +334,11 @@
   body.bf-fixed .fixed-nav{top:calc(28px + var(--bf-h,0px));}
   @media (max-width:720px){ .bf-banner{font-size:12px;padding:8px 12px;} body.bf-fixed .fixed-nav{top:calc(64px + var(--bf-h,0px));} }
 </style>
-<a class="bf-banner" id="bfBanner" href="/da/priser#christmas-set"><span data-phase="bf">Black Friday · Julebordsæt fra 495 kr · Bestil senest mandag 30. november →</span><span data-phase="xmas">Kun i december · Julebordsættet · Bestil senest 15. december →</span></a>
+<a class="bf-banner" id="bfBanner" href="/da/priser#christmas-set"><span data-phase="bf">Black Friday · Julebordsæt fra 495 kr · Bestil senest mandag 30. november →</span><span data-phase="xmas">Kun i december · Julebordsættet · Bestillinger til og med 31. december →</span></a>
 <script>
   (function(){
     var bfEnd   = Date.parse('2026-11-30T23:00:00Z'); /* Black Friday ends: 1 Dec 2026 00:00 Copenhagen */
-    var xmasEnd = Date.parse('2026-12-15T23:00:00Z'); /* Christmas offer ends: 16 Dec 2026 00:00 Copenhagen (last order day 15 Dec) */
+    var xmasEnd = Date.parse('2026-12-31T23:00:00Z'); /* Christmas offer ends: 1 Jan 2027 00:00 Copenhagen (last order day 31 Dec) */
     var b=document.getElementById('bfBanner'); if(!b) return;
     var now=Date.now();
     if(now >= xmasEnd){ b.remove(); return; }

@@ -638,11 +638,11 @@
   body.bf-fixed .fixed-nav{top:calc(28px + var(--bf-h,0px));}
   @media (max-width:720px){ .bf-banner{font-size:12px;padding:8px 12px;} body.bf-fixed .fixed-nav{top:calc(64px + var(--bf-h,0px));} }
 </style>
-<a class="bf-banner" id="bfBanner" href="/pricing#christmas-set"><span data-phase="bf">Black Friday · Christmas Table Set from 495 kr · Orders until Monday 30 November →</span><span data-phase="xmas">December only · The Christmas Table Set · Order by 15 December →</span></a>
+<a class="bf-banner" id="bfBanner" href="/pricing#christmas-set"><span data-phase="bf">Black Friday · Christmas Table Set from 495 kr · Orders until Monday 30 November →</span><span data-phase="xmas">December only · The Christmas Table Set · Orders until 31 December →</span></a>
 <script>
   (function(){
     var bfEnd   = Date.parse('2026-11-30T23:00:00Z'); /* Black Friday ends: 1 Dec 2026 00:00 Copenhagen */
-    var xmasEnd = Date.parse('2026-12-15T23:00:00Z'); /* Christmas offer ends: 16 Dec 2026 00:00 Copenhagen (last order day 15 Dec) */
+    var xmasEnd = Date.parse('2026-12-31T23:00:00Z'); /* Christmas offer ends: 1 Jan 2027 00:00 Copenhagen (last order day 31 Dec) */
     var b=document.getElementById('bfBanner'); if(!b) return;
     var now=Date.now();
     if(now >= xmasEnd){ b.remove(); return; }
@@ -782,7 +782,7 @@
 
   <!-- Christmas version (1 December until xmasEnd) -->
   <div data-phase="xmas">
-    <span class="bf-pill">Available this December only · Order by 15 December</span>
+    <span class="bf-pill">Available this December only · Orders until 31 December</span>
     <h2>The Christmas Table Set.</h2>
     <p class="bf-intro">Every guest gets a seat. Now give every seat a name. Our Christmas design, personalised with your guests' names and printed by hand in Copenhagen.</p>
     <div class="bf-cards">
@@ -791,7 +791,7 @@
       <div class="bf-card black"><span class="bf-label">UK · print-at-home</span><span class="bf-price">from £35</span><span class="bf-text">Your personalised design as a ready-to-print file.</span><span class="bf-small">Extra guests on request</span></div>
     </div>
     <p class="bf-bonus">Add a matching menu card in the same style for 175 kr.</p>
-    <p class="bf-note">1 round of small changes · Pick up in Copenhagen or sent by post · Last order day: 15 December · Want something fully custom? See the packages above.</p>
+    <p class="bf-note">For Christmas Eve, order by 18 December · Celebrating later? Orders until 31 December · 1 round of small changes · Pick up in Copenhagen or sent by post · Want something fully custom? See the packages above.</p>
   </div>
 
   <div class="bf-btns">
@@ -801,7 +801,7 @@
   <script>
     (function(){
       var bfEnd   = Date.parse('2026-11-30T23:00:00Z'); /* 1 Dec 2026 00:00 Copenhagen */
-      var xmasEnd = Date.parse('2026-12-15T23:00:00Z'); /* 16 Dec 2026 00:00 Copenhagen: last order day is 15 December */
+      var xmasEnd = Date.parse('2026-12-31T23:00:00Z'); /* 1 Jan 2027 00:00 Copenhagen: last order day is 31 December */
       var s=document.getElementById('christmas-set'); if(!s) return;
       var now=Date.now();
       if(now >= xmasEnd){ s.remove(); return; }

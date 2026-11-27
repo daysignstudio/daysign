@@ -639,11 +639,11 @@
   body.bf-fixed .fixed-nav{top:calc(28px + var(--bf-h,0px));}
   @media (max-width:720px){ .bf-banner{font-size:12px;padding:8px 12px;} body.bf-fixed .fixed-nav{top:calc(64px + var(--bf-h,0px));} }
 </style>
-<a class="bf-banner" id="bfBanner" href="/da/priser#christmas-set"><span data-phase="bf">Black Friday · Julebordsæt fra 495 kr · Bestil senest mandag 30. november →</span><span data-phase="xmas">Kun i december · Julebordsættet · Bestil senest 15. december →</span></a>
+<a class="bf-banner" id="bfBanner" href="/da/priser#christmas-set"><span data-phase="bf">Black Friday · Julebordsæt fra 495 kr · Bestil senest mandag 30. november →</span><span data-phase="xmas">Kun i december · Julebordsættet · Bestillinger til og med 31. december →</span></a>
 <script>
   (function(){
     var bfEnd   = Date.parse('2026-11-30T23:00:00Z'); /* Black Friday ends: 1 Dec 2026 00:00 Copenhagen */
-    var xmasEnd = Date.parse('2026-12-15T23:00:00Z'); /* Christmas offer ends: 16 Dec 2026 00:00 Copenhagen (last order day 15 Dec) */
+    var xmasEnd = Date.parse('2026-12-31T23:00:00Z'); /* Christmas offer ends: 1 Jan 2027 00:00 Copenhagen (last order day 31 Dec) */
     var b=document.getElementById('bfBanner'); if(!b) return;
     var now=Date.now();
     if(now >= xmasEnd){ b.remove(); return; }
@@ -783,7 +783,7 @@
 
   <!-- Christmas version (1 December until xmasEnd) -->
   <div data-phase="xmas">
-    <span class="bf-pill">Kun i december · Bestil senest 15. december</span>
+    <span class="bf-pill">Kun i december · Bestillinger til og med 31. december</span>
     <h2>Julebordsættet.</h2>
     <p class="bf-intro">Alle gæster får en plads. Giv nu hver plads et navn. Vores juledesign, personliggjort med jeres gæsters navne og trykt i hånden i København.</p>
     <div class="bf-cards">
@@ -792,7 +792,7 @@
       <div class="bf-card black"><span class="bf-label">UK · print selv</span><span class="bf-price">fra £35</span><span class="bf-text">Jeres personlige design som trykklar fil.</span><span class="bf-small">Ekstra gæster efter aftale</span></div>
     </div>
     <p class="bf-bonus">Tilføj et matchende menukort i samme stil for 175 kr.</p>
-    <p class="bf-note">1 runde små rettelser · Afhentning i København eller sendt med posten · Sidste bestillingsdag: 15. december · Vil I have noget helt unikt? Se pakkerne ovenfor.</p>
+    <p class="bf-note">Til juleaften: bestil senest 18. december · Fejrer I senere? Bestillinger til og med 31. december · 1 runde små rettelser · Afhentning i København eller sendt med posten · Vil I have noget helt unikt? Se pakkerne ovenfor.</p>
   </div>
 
   <div class="bf-btns">
@@ -802,7 +802,7 @@
   <script>
     (function(){
       var bfEnd   = Date.parse('2026-11-30T23:00:00Z'); /* 1 Dec 2026 00:00 Copenhagen */
-      var xmasEnd = Date.parse('2026-12-15T23:00:00Z'); /* 16 Dec 2026 00:00 Copenhagen: last order day is 15 December */
+      var xmasEnd = Date.parse('2026-12-31T23:00:00Z'); /* 1 Jan 2027 00:00 Copenhagen: last order day is 31 December */
       var s=document.getElementById('christmas-set'); if(!s) return;
       var now=Date.now();
       if(now >= xmasEnd){ s.remove(); return; }
