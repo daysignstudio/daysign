@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daysign · Partner with us</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FDFDFB;--ink:#111111;--muted:#5c5c5c;--line:#111111;--pink:#FF1493;--yellow:#F5E500;--green:#4ADE94;--card:#FFFFFF;color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font-family:'Inter Tight',Helvetica,Arial,sans-serif;font-size:18px;line-height:1.5;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+h1,h2,h3,.logo,.num-big{font-family:'Coolvetica','Inter Tight',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-0.025em;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,44px)}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.logo{font-size:28px;line-height:1}
+.pill{display:inline-block;border:2px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
+.pill.solid{background:var(--ink);color:var(--bg)}
+.pill:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+section{padding:clamp(56px,8vw,104px) 0}
+.b-pink{background:var(--pink);--line:#111111;--muted:#111111}
+.b-black{background:#111111;color:#FDFDFB;--ink:#FDFDFB;--line:#FDFDFB;--muted:#bdbdbd}
+.b-white{background:var(--bg)}
+.topbar+.hero{padding-top:clamp(32px,5vw,64px)}
+.b-white+.b-white{padding-top:0}
+.b-white+.b-white .wrap{border-top:2px solid #111111;padding-top:clamp(56px,8vw,104px)}
+.b-pink .hero-title,.b-pink h2{color:#FDFDFB}
+.b-black .way{background:#FDFDFB;color:#111111;border-color:#FDFDFB}
+.b-black .way.hot{background:var(--pink);border-color:var(--pink)}
+.b-black .way .n{color:var(--pink)}
+.b-black .way.hot .n{color:#111111}
+.b-pink .pill{border-color:#111111;color:#111111}
+.b-pink .pill.solid{background:#111111;color:#FDFDFB}
+.label{font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0 0 20px}
+.hero h1{font-size:clamp(48px,8vw,104px);line-height:.95;max-width:14ch}
+.hero p:not(.label){max-width:560px;margin:24px 0 0;font-size:clamp(18px,2vw,22px)}
+.make{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--line)}
+.make p{margin:0;padding:18px 0;border-bottom:1px solid var(--line);font-weight:500}
+.make p:nth-child(3n+2),.make p:nth-child(3n+3){padding-left:16px}
+.ways{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.way{border:2px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px;background:var(--card)}
+.way.hot{background:var(--pink);color:#111111;border-color:var(--pink)}
+.way .n{font-size:14px;font-weight:700;color:var(--pink)}
+.way.hot .n{color:#111111}
+.way h3{font-size:30px;line-height:1.05}
+.way p{margin:0;font-size:16px}
+.way .term{margin-top:auto;padding-top:14px;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.step{border-top:2px solid var(--line);padding-top:14px}
+.step .n{font-size:14px;font-weight:700;color:var(--pink)}
+.step h3{font-size:22px;margin:6px 0 6px}
+.step p{margin:0;font-size:15px;color:var(--muted)}
+.steps .step{appearance:none;background:none;border:0;border-top:2px solid var(--line);padding:14px 0 0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:6px}
+.steps .step .h{font-family:'Coolvetica','Inter Tight',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-0.025em;font-size:22px}
+.steps .step .d{font-size:15px;color:var(--muted)}
+.steps .step[aria-selected="true"]{border-top:6px solid var(--pink);padding-top:10px}
+.steps .step:hover .h{text-decoration:underline}
+.steps .step:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
+.hint{font-size:14px;color:var(--muted);margin:16px 0 0}
+.panel[hidden]{display:none}
+.flow{margin:8px 0 24px}
+.flow svg{display:block;width:100%;height:auto;max-width:100%}
+.step .n{white-space:nowrap}
+.brief{margin-top:56px;display:grid;grid-template-columns:1fr 1.6fr;gap:32px;align-items:start;border:2px solid #111111;border-radius:20px;padding:32px;background:#FFFFFF}
+.brief h3{font-size:clamp(28px,3vw,40px);line-height:1;margin:0 0 24px}
+.brief-intro{margin:0 0 24px;font-size:17px;line-height:1.5}
+.brief .pill{font-size:17px;padding:14px 24px}
+.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px;counter-reset:c}
+.checks li{counter-increment:c;display:grid;grid-template-columns:40px 1fr;column-gap:12px;padding:14px 0;border-top:1px solid #111111}
+.checks li::before{content:counter(c);grid-row:span 2;width:32px;height:32px;border-radius:50%;background:var(--pink);color:#111111;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.checks li:nth-child(3n+2)::before{background:var(--yellow)}
+.checks li:nth-child(3n)::before{background:var(--green)}
+.checks b{font-weight:700}
+.checks span{font-size:15px;line-height:1.5;color:#444444;margin-top:2px}
+@media (max-width:820px){.brief{grid-template-columns:1fr}.checks{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th,td{text-align:left;padding:14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:700}
+td:not(:first-child),th:not(:first-child){text-align:right}
+.pkg{margin-top:40px;border:2px solid #111111;border-radius:20px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--yellow);color:#111111}
+.pkg h3{font-size:clamp(28px,3vw,40px);line-height:1}
+.pkg p{margin:8px 0 0;max-width:620px}
+.pkg .label{color:#111111}
+.pkg .pill{font-size:17px;padding:14px 24px}
+.note{font-size:14px;color:var(--muted);margin:14px 0 0}
+.work{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.work figure{margin:0}
+.work img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;max-width:100%}
+.work figcaption{font-size:14px;margin-top:8px}
+.work figcaption span{display:block;color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.proj{appearance:none;border:0;background:none;padding:0;text-align:left;color:inherit;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:10px}
+.proj .ph{position:relative;width:100%;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:#222}
+.proj img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.proj:hover img{transform:scale(1.03)}
+.proj.feature{grid-column:1/-1}
+.proj.feature .ph{aspect-ratio:16/8}
+.proj.feature img{object-position:50% 50%}
+.proj .t{font-family:'Coolvetica','Inter Tight',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:-0.025em;font-size:24px;line-height:1.1}
+.proj .m{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--muted)}
+.proj .m b{color:var(--pink);font-weight:700;white-space:nowrap}
+.proj:focus-visible{outline:3px solid var(--pink);outline-offset:6px;border-radius:16px}
+.proj.empty .ph{border:2px dashed #FDFDFB;background:transparent;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-size:18px}
+.proj-modal{border:0;padding:0;border-radius:20px;width:min(1200px,94vw);max-height:92vh;background:#FDFDFB;color:#111111}
+.proj-modal::backdrop{background:rgba(17,17,17,.82)}
+.pm-inner{display:grid;grid-template-columns:1.35fr 1fr;gap:32px;padding:28px;position:relative;max-height:92vh;overflow:auto;box-sizing:border-box}
+.pm-close{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:2px solid #111111;background:#FDFDFB;font-size:26px;line-height:1;cursor:pointer;color:#111111}
+.pm-close:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+#pm-media video,.pm-gallery img#pm-main{width:100%;aspect-ratio:4/3;object-fit:contain;background:#f0ede8;border-radius:14px;display:block}
+.pm-thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.pm-thumbs button{width:72px;height:72px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;background:none}
+.pm-thumbs button[aria-pressed="true"]{border-color:var(--pink)}
+.pm-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.pm-thumbs button{position:relative}
+.pm-thumbs button.is-video::after{content:"\25B6";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#FDFDFB;font-size:22px;background:rgba(17,17,17,.35)}
+.pm-text{padding-top:8px}
+.pm-tag{font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#5c5c5c;margin:0 0 10px}
+.pm-text h3{font-size:clamp(30px,3vw,42px);line-height:1;margin:0 0 16px;padding-right:48px}
+.pm-summary{font-size:19px;margin:0 0 20px}
+.pm-h{font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:20px 0 8px;color:var(--pink)}
+.pm-text ul{margin:0;padding-left:20px}
+.pm-text li{margin:4px 0}
+.pm-text p{margin:0}
+.pm-text .pm-h{margin:24px 0 8px}
+.pm-text .pm-summary{margin:0 0 4px}
+.pm-credits{margin-top:20px!important;font-size:14px;color:#5c5c5c;border-top:1px solid #111111;padding-top:12px}
+@media (max-width:820px){.projects{grid-template-columns:1fr}.pm-inner{grid-template-columns:1fr}.proj.feature .ph{aspect-ratio:4/3}}
+@media (prefers-reduced-motion:reduce){.proj img{transition:none}.proj:hover img{transform:none}}
+.cta h2{font-size:clamp(40px,6vw,80px);line-height:.95;max-width:14ch}
+.cta .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cta .row .pill{font-size:17px;padding:14px 24px}
+footer{padding:24px 0 40px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media (max-width:820px){.make{grid-template-columns:1fr}.make p{padding-left:0!important}.ways,.steps{grid-template-columns:1fr}.work{grid-template-columns:repeat(2,1fr)}td:not(:first-child),th:not(:first-child){text-align:left}}
+</style>
+</head>
+<body>
+<div class="b-pink topbar"><div class="wrap">
+<header>
+  <span class="logo">Daysign:)</span>
+  <a class="pill" href="mailto:hello@daysign.studio?subject=Partnership">Partner with us</a>
+</header>
+</div></div>
+
+<section class="hero b-pink"><div class="wrap">
+  <p class="label">For planners, stylists and event agencies</p>
+  <h1 class="hero-title">The paper side of your events.</h1>
+  <p>We design and print invitations, menus, place cards and signage for your events, so every table looks finished.</p>
+</div></section>
+
+<section class="b-white"><div class="wrap">
+  <p class="label">What we make</p>
+  <div class="make">
+    <p>Invitations &amp; save the dates</p><p>Menus &amp; place cards</p><p>Seating charts &amp; signage</p>
+    <p>Corporate &amp; julefrokost stationery</p><p>Launch cards &amp; press kits</p><p>Name ornaments &amp; small details</p>
+  </div>
+</div></section>
+
+<section class="b-black"><div class="wrap">
+  <p class="label">Two ways to work together</p>
+  <div class="ways">
+    <article class="way">
+      <span class="n">01</span><h3>Refer us</h3>
+      <p>Send clients our way. We handle design, print and delivery.</p>
+      <p class="term">You get 10% of the design fee, paid as soon as the client has paid</p>
+    </article>
+    <article class="way hot">
+      <span class="n">02</span><h3>Sell it as your own</h3>
+      <p>Add stationery to your own offer. We design and print it behind the scenes, you deliver it to your client under your name and set your own price.</p>
+      <p class="term">You pay 15% less than the list price for design</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="b-white"><div class="wrap">
+  <p class="label">How it works</p>
+  <div class="flow" role="img" aria-label="Four steps: brief, proof, print, delivery">
+    <svg viewBox="0 0 1000 120" width="100%" height="auto" aria-hidden="true">
+      <line x1="125" y1="60" x2="875" y2="60" stroke="#111111" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+      <circle cx="125" cy="60" r="46" fill="#FF1493"/>
+      <g fill="none" stroke="#111111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="111" y="42" width="28" height="36" rx="3"/><path d="M118 54h14M118 62h14M118 70h8"/></g>
+      <circle cx="375" cy="60" r="46" fill="#F5E500"/>
+      <g fill="none" stroke="#111111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="355" y="44" width="40" height="30" rx="3"/><path d="M365 59l7 7 13-14"/></g>
+      <circle cx="625" cy="60" r="46" fill="#4ADE94"/>
+      <g fill="none" stroke="#111111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="607" y="52" width="36" height="26" rx="3"/><path d="M613 46h24M619 40h12"/></g>
+      <circle cx="875" cy="60" r="46" fill="#111111"/>
+      <g fill="none" stroke="#FDFDFB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="857" y="50" width="36" height="28" rx="2"/><path d="M857 60h36M875 50v28"/></g>
+    </svg>
+  </div>
+  <div class="steps" role="tablist" aria-label="Steps">
+    <button type="button" class="step" role="tab" id="t-brief" aria-controls="p-brief" aria-selected="true"><span class="n">01 · Day 1</span><span class="h">Brief</span><span class="d">You send the brief. We reply with a quote within 24 hours.</span></button>
+    <button type="button" class="step" role="tab" id="t-proof" aria-controls="p-proof" aria-selected="false"><span class="n">02 · 1–4 weeks</span><span class="h">Proof</span><span class="d">First design for you to share with your client, with 2 rounds of changes.</span></button>
+    <button type="button" class="step" role="tab" id="t-print" aria-controls="p-print" aria-selected="false"><span class="n">03 · 1–2 weeks</span><span class="h">Print</span><span class="d">Printed and finished by hand, or with our print partner.</span></button>
+    <button type="button" class="step" role="tab" id="t-delivery" aria-controls="p-delivery" aria-selected="false"><span class="n">04 · Before the event</span><span class="h">Delivery</span><span class="d">Named, packed and ready for the table.</span></button>
+  </div>
+  <p class="hint">Tap a step to see the details.</p>
+  <div class="brief panel" role="tabpanel" id="p-brief" aria-labelledby="t-brief">
+    <div>
+      <p class="label" style="margin-bottom:10px">The brief</p>
+      <h3>Six things we need to start.</h3>
+      <p class="brief-intro">The more we know, the faster the first proof. If something isn't decided yet, just say so and we'll work it out together.</p>
+      <a class="pill solid" href="mailto:hello@daysign.studio?subject=Brief&amp;body=1.%20Date%2C%20venue%20and%20number%20of%20guests%3A%0A2.%20Pieces%20you%20need%3A%0A3.%20Colours%2C%20mood%20or%20a%20moodboard%20link%3A%0A4.%20Guest%20names%20(now%20or%20later)%3A%0A5.%20Delivery%20deadline%3A%0A6.%20Budget%20range%3A">Send a brief →</a>
+    </div>
+    <ol class="checks">
+      <li><b>Date, venue and guests</b><span>The date and place of the event, and roughly how many guests are coming. An estimate is fine at this stage.</span></li>
+      <li><b>Pieces you need</b><span>Invitations, menus, place cards, a seating chart, a welcome sign or something else. Not sure yet? Tell us about the event and we'll suggest what makes sense.</span></li>
+      <li><b>Look and mood</b><span>The colours and feeling of the event. A moodboard, a few photos, the flowers or the style of the venue all help us match it.</span></li>
+      <li><b>Guest names</b><span>A simple list, spelled exactly as the names should appear. You can send it later, at the latest 2 weeks before the event.</span></li>
+      <li><b>Delivery deadline</b><span>When everything needs to be at the venue or with you. We plan design and printing backwards from this date.</span></li>
+      <li><b>Budget range</b><span>A rough range is enough. It helps us suggest the paper, finishes and pieces that fit, instead of guessing.</span></li>
+    </ol>
+  </div>
+  <div class="brief panel" role="tabpanel" id="p-proof" aria-labelledby="t-proof">
+    <div>
+      <p class="label" style="margin-bottom:10px">The proof</p>
+      <h3>See it before it's printed.</h3>
+      <p class="brief-intro">About 1 week for a single piece, up to 4 weeks for a full event identity.</p>
+    </div>
+    <ol class="checks">
+      <li><b>Every piece, designed</b><span>A full design of everything you ordered, as a PDF you can share with your client as part of your concept.</span></li>
+      <li><b>2 rounds of changes</b><span>Included in the price. Extra rounds are possible at our hourly rate.</span></li>
+      <li><b>Names and text checked</b><span>We check every name, date and line against your list before anything goes to print.</span></li>
+      <li><b>Paper and finishes</b><span>We suggest the paper and finishes that fit the look and the budget, and send samples on request.</span></li>
+    </ol>
+  </div>
+  <div class="brief panel" role="tabpanel" id="p-print" aria-labelledby="t-print">
+    <div>
+      <p class="label" style="margin-bottom:10px">The print</p>
+      <h3>Made by hand, or by our print partner.</h3>
+      <p class="brief-intro">Small runs from our studio take about 1 week. Larger runs and special finishes take about 2 weeks, as print partners are often booked up. Production is quoted separately, once the design is agreed.</p>
+    </div>
+    <ol class="checks">
+      <li><b>Small runs in our studio</b><span>Up to 100 pieces printed and finished by hand in Copenhagen, on thick 300 g card.</span></li>
+      <li><b>Larger runs and finishes</b><span>Bigger quantities, foil, embossing and large-format signs are made with our print partner.</span></li>
+      <li><b>The small details</b><span>Ribbons, cut shapes and envelopes, added by hand where the design needs them.</span></li>
+      <li><b>Checked before packing</b><span>Every piece is checked for names, colour and cut before it leaves the studio.</span></li>
+    </ol>
+  </div>
+  <div class="brief panel" role="tabpanel" id="p-delivery" aria-labelledby="t-delivery">
+    <div>
+      <p class="label" style="margin-bottom:10px">The delivery</p>
+      <h3>Ready to set on the table.</h3>
+      <p class="brief-intro">Delivered at least 3 days before the event, so there's time to set up without stress.</p>
+    </div>
+    <ol class="checks">
+      <li><b>Packed your way</b><span>Sorted per table or in guest-list order, labelled so your team can set the room fast.</span></li>
+      <li><b>Copenhagen</b><span>Pick up at the studio, or delivered to you or the venue by arrangement.</span></li>
+      <li><b>Rest of Denmark</b><span>Sent by post, with the delivery time planned into the schedule.</span></li>
+      <li><b>UK</b><span>Print-ready files for your local printer, prepared to the right size and paper.</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="b-white"><div class="wrap">
+  <p class="label">Prices</p>
+  <table>
+    <thead><tr><th>Service</th><th>List price</th><th>Partner price</th></tr></thead>
+    <tbody>
+      <tr><td>One Piece · one custom-designed piece</td><td>from 2,500 kr</td><td>from 2,125 kr</td></tr>
+      <tr><td>The Essentials · the key pieces for one event</td><td>from 12,000 kr</td><td>from 10,200 kr</td></tr>
+      <tr><td>The Full Day · complete event identity</td><td>from 25,000 kr</td><td>from 21,250 kr</td></tr>
+      <tr><td>Something Wild · launches, pop-ups, activations</td><td>Let's talk</td><td>Let's talk</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Custom design, 2 rounds of revisions included. The partner price applies to design; production is quoted separately per project at our standard rates. One partner model per project. Prices excl. VAT where applicable.</p>
+  <div class="pkg">
+    <div>
+      <p class="label" style="margin-bottom:10px">Works with both</p>
+      <h3>Need it for every event? Get a fixed-price package.</h3>
+      <p>Tell us what your events usually need. We put it into one package with one price for the whole year, so you can quote your clients straight away.</p>
+    </div>
+    <a class="pill solid" href="mailto:hello@daysign.studio?subject=Partner%20package">Ask for a package →</a>
+  </div>
+</div></section>
+
+<section class="b-black"><div class="wrap">
+  <p class="label">Selected work</p>
+  <div class="projects" id="projects"></div>
+  <dialog class="proj-modal" id="proj" aria-labelledby="proj-title">
+    <div class="pm-inner">
+      <button type="button" class="pm-close" id="pm-close" aria-label="Close">×</button>
+      <div class="pm-gallery">
+        <div id="pm-media"></div>
+        <div class="pm-thumbs" id="pm-thumbs"></div>
+      </div>
+      <div class="pm-text">
+        <p class="pm-tag" id="pm-tag"></p>
+        <h3 id="proj-title"></h3>
+        <p class="pm-summary" id="pm-summary"></p>
+        <p class="pm-h">What we made</p>
+        <ul id="pm-made"></ul>
+        <p class="pm-h">How we worked</p>
+        <p id="pm-how"></p>
+        <p class="pm-credits" id="pm-credits"></p>
+      </div>
+    </div>
+  </dialog>
+</div></section>
+
+<section class="b-pink cta"><div class="wrap">
+  <h2>Let's make your next table.</h2>
+  <div class="row">
+    <a class="pill solid" href="mailto:hello@daysign.studio?subject=Partnership">hello@daysign.studio</a>
+    <a class="pill" href="https://www.instagram.com/itsdaysign/">@itsdaysign</a>
+    <a class="pill" href="https://daysign.studio/pricing">daysign.studio</a>
+  </div>
+</div></section>
+
+<div class="wrap">
+<footer><span>Daysign Studio · Copenhagen &amp; London</span><span>Good days deserve good design.</span></footer>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.steps [role="tab"]'));
+  function show(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t);});
+    t.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;if(n===null)return;n=(n+tabs.length)%tabs.length;tabs[n].focus();show(tabs[n]);e.preventDefault();});
+  });
+  if(tabs.length)show(tabs[0]);
+})();
+</script>
+<script>
+var IMG={"wed_card": "assets/wed_card.jpg", "p_video_still": "assets/p_video_still.jpg", "m_env": "assets/m_env.jpg", "u_flowers": "assets/u_flowers.jpg", "m_match": "assets/m_match.jpg", "u_invite": "assets/u_invite.jpg", "u_plate": "assets/u_plate.jpg", "m_plate": "assets/m_plate.jpg", "u_table": "assets/u_table.jpg", "m_card": "assets/m_card.jpg", "g_fan": "assets/g_fan.jpg", "m_stack": "assets/m_stack.jpg", "ac01": "https://daysign.studio/images/anne-cas-wedding-stationery-01.webp", "ac02": "https://daysign.studio/images/anne-cas-wedding-stationery-02.webp", "ac10": "https://daysign.studio/images/anne-cas-wedding-stationery-10.webp", "ac11": "https://daysign.studio/images/anne-cas-wedding-stationery-11.webp", "ac13": "https://daysign.studio/images/anne-cas-wedding-stationery-13.webp", "bp01": "https://daysign.studio/images/birthday-invitation-poster-01.webp", "bp02": "https://daysign.studio/images/birthday-invitation-poster-02.webp", "bp03": "https://daysign.studio/images/birthday-invitation-poster-03.webp", "bp04": "https://daysign.studio/images/birthday-invitation-poster-04.webp", "g_process_still": "assets/g_process_still.jpg", "p_black": "assets/p_black.jpg", "g_mat": "assets/g_mat.jpg", "p_reel_still": "assets/p_reel_still.jpg"};
+var P=[
+{id:"annecas",title:"Anne & Cas, wedding identity",tag:"Wedding · Client project",images:["ac13","wed_card","ac02","ac01","ac10","ac11"],summary:"A full day-of identity for Anne & Cas's wedding at the Red House, built around a hand-drawn signage system that guided guests from ceremony to cake.",made:["A bilingual welcome schedule in Danish and English","Striped directional signs for the ceremony and the bar","A seating chart with a hand-drawn table map","Menus, programmes, envelopes and handwritten place cards","A cake-table backdrop that doubles as a dessert menu"],how:"Every touchpoint got its own hand-lettered illustration. The palette of red, green and blue on cream echoed the striped tents and checkered tablecloths of the reception, so the print felt like part of the party rather than instructions pinned to it.",credits:"Wedding identity and illustration: Daysign \u00b7 2026"},
+{id:"wonder",title:"8th Wonder of the World, birthday",tag:"Birthday · Client project",images:["bp02","bp01","bp03","bp04"],summary:"A travel-themed birthday where one invitation poster became the look of the whole party.",made:["An invitation poster built around a vintage suitcase","An A-frame sign at the party entrance","Matching luggage tags","Print pieces for the party table, in the same travel theme"],how:"The suitcase became the layout: the handle holds the party details, stickers and tags carry the dress code and schedule. Printed at poster size, so it hung as decoration on the day instead of living in an inbox.",credits:"Invitation and party design: Daysign \u00b7 2026"},
+{id:"miu",title:"What if Miu Miu hosted Christmas",tag:"Brand dinner · Self-initiated concept",images:["u_plate",{video:"assets/u_card.mp4",poster:"u_flowers"},"u_flowers","u_table","u_invite"],summary:"A Christmas dinner imagined for Miu Miu: the logo melts in the ice, the guest's name stays.",made:["Original place cards shaped like a flower, opening to show the guest's name","A matching invitation and menu in pale blue and burgundy","A print set designed to sit together on every plate","The concept and mood for the whole evening"],how:"Part of our What if series, where we imagine how a brand would celebrate. We created the concept and mood of the dinner around one contrast, the brand disappears by midnight and the personal details go home, and designed the print that carries it. The table, ice cubes and desserts in the photos are part of the concept visuals.",credits:"Concept, mood and print design: Daysign \u00b7 Not affiliated with Miu Miu"},
+{id:"xmas",title:"Christmas table identity",tag:"Christmas dinner · Self-initiated",images:["m_match","m_env","m_plate","m_stack","m_card"],summary:"A Christmas table where every guest finds their own name, and a foil ornament that goes home with them.",made:["Vellum envelopes with each guest's name and a silver seal","A different foil ornament for every guest","Matchboxes with the guests' names","A Christmas card in the same style: We are glad to have you here"],how:"We started from one idea: something on the table that every guest keeps. The foil ornaments were designed by Lisa Kucheruk, the print design by Daysign, and every piece was personalised with a guest's name.",credits:"Foil ornaments: Lisa Kucheruk \u00b7 Print design: Daysign"},
+{id:"ganni",title:"Collection card, GANNI FW26",tag:"Launch · Self-initiated concept",images:["g_fan",{video:"assets/g_process.mp4",poster:"g_process_still"},"g_mat"],summary:"A collection card shaped like a stone: shaped by water, worn by wind, covered in moss.",made:["A die-cut paper stone in layers","Each layer a material from the collection: leopard, leather, check, fur, lace, denim","Riveted, so the layers open like a fan","The collection story printed on vellum"],how:"We started from the collection's themes of sea, shore, plants and wind, and looked for one object that holds them all. The stone became the format, and its layers became the collection.",credits:"Concept and design: Daysign \u00b7 Not affiliated with GANNI"},
+{id:"pandora",title:"Spinning bauble, Pandora winter charms",tag:"Launch · Self-initiated concept",images:["p_black",{video:"assets/p_reel.mp4",poster:"p_reel_still"},{video:"assets/p_spin.mp4",poster:"p_video_still"}],summary:"A Christmas bauble where every layer turns to show a new winter charm.",made:["A layered card in the shape of a bauble","Every layer turns to reveal a new charm","Hangs on the tree after the launch"],how:"A launch card that people keep: a product overview at the launch, and a Christmas ornament afterwards.",credits:"Concept and design: Daysign \u00b7 Not affiliated with Pandora"}
+];
+(function(){
+  var grid=document.getElementById('projects'),dlg=document.getElementById('proj'),thumbs=document.getElementById('pm-thumbs'),cur=null,idx=0,opener=null;
+  function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e;}
+  P.forEach(function(p){
+    var b=el('button','proj'+(p.feature?' feature':'')+(p.empty?' empty':''));b.type='button';
+    var ph=el('span','ph');
+    if(p.empty){ph.textContent=p.placeholder;b.disabled=true;}
+    else{var f=p.images.find(function(x){return typeof x==='string';});var im=el('img');im.src=IMG[f];im.alt=p.title;im.loading='lazy';ph.appendChild(im);}
+    b.appendChild(ph);b.appendChild(el('span','t',p.title));
+    var m=el('span','m');m.appendChild(el('span',null,p.tag));if(!p.empty)m.appendChild(el('b',null,'View project →'));b.appendChild(m);
+    if(!p.empty)b.addEventListener('click',function(){opener=b;open(p);});
+    grid.appendChild(b);
+  });
+  function setImg(i){idx=i;var it=cur.images[i];var box=document.getElementById('pm-media');box.innerHTML='';
+    if(typeof it==='string'){var im=el('img');im.id='pm-main';im.src=IMG[it];im.alt=cur.title+', image '+(i+1)+' of '+cur.images.length;box.appendChild(im);}
+    else{var v=el('video');v.id='pm-main';v.src=it.video;v.poster=IMG[it.poster];v.muted=true;v.loop=true;v.playsInline=true;v.controls=true;v.setAttribute('playsinline','');v.setAttribute('aria-label',cur.title+', video');box.appendChild(v);var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});}
+    [].forEach.call(thumbs.children,function(t,k){t.setAttribute('aria-pressed',k===i);});}
+  function open(p){
+    cur=p;document.getElementById('proj-title').textContent=p.title;document.getElementById('pm-tag').textContent=p.tag;
+    document.getElementById('pm-summary').textContent=p.summary;document.getElementById('pm-how').textContent=p.how;document.getElementById('pm-credits').textContent=p.credits;
+    var ul=document.getElementById('pm-made');ul.innerHTML='';p.made.forEach(function(x){ul.appendChild(el('li',null,x));});
+    thumbs.innerHTML='';p.images.forEach(function(k,i){var vid=typeof k!=='string';var t=el('button',vid?'is-video':'');t.type='button';t.setAttribute('aria-label',(vid?'Video ':'Image ')+(i+1));var ti=el('img');ti.src=IMG[vid?k.poster:k];ti.alt='';t.appendChild(ti);t.addEventListener('click',function(){setImg(i);});thumbs.appendChild(t);});
+    setImg(0);
+    if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+    document.getElementById('pm-close').focus();
+  }
+  function close(){dlg.close?dlg.close():dlg.removeAttribute('open');}
+  document.getElementById('pm-close').addEventListener('click',close);
+  dlg.addEventListener('click',function(e){if(e.target===dlg)close();});
+  dlg.addEventListener('close',function(){var v=dlg.querySelector('video');if(v)v.pause();if(opener)opener.focus();});
+  dlg.addEventListener('keydown',function(e){if(!cur)return;if(e.key==='ArrowRight'){setImg((idx+1)%cur.images.length);}else if(e.key==='ArrowLeft'){setImg((idx-1+cur.images.length)%cur.images.length);}});
+})();
+</script>
+</body>
+</html>
