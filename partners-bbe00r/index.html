@@ -9,7 +9,6 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -95,6 +94,17 @@ td:not(:first-child),th:not(:first-child){text-align:right}
 .work img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;max-width:100%}
 .work figcaption{font-size:14px;margin-top:8px}
 .work figcaption span{display:block;color:var(--muted)}
+.strip{padding:clamp(40px,5vw,64px) 0!important;overflow:hidden}
+.marquee{overflow:hidden}
+.track{display:flex;gap:16px;width:max-content;animation:ds-scroll 60s linear infinite}
+.track .dup{display:flex;gap:16px}
+
+@keyframes ds-scroll{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 8px))}}
+.track button{appearance:none;border:0;padding:0;background:none;cursor:pointer;text-align:left;color:#111111;font:inherit;display:flex;flex-direction:column;gap:8px;width:clamp(200px,22vw,300px);flex:none}
+.track img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;background:#eee9e1}
+.track span{font-size:14px;font-weight:700}
+.track button:focus-visible{outline:3px solid var(--pink);outline-offset:4px;border-radius:14px}
+@media (prefers-reduced-motion:reduce){.track{animation:none}.marquee{overflow-x:auto}.track .dup{display:none}}
 .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .proj{appearance:none;border:0;background:none;padding:0;text-align:left;color:inherit;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:10px}
 .proj .ph{position:relative;width:100%;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:#222}
@@ -152,7 +162,11 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--muted);display:flex;justif
   <p class="label">For planners, stylists and event agencies</p>
   <h1 class="hero-title">The paper side of your events.</h1>
   <p>We design and print invitations, menus, place cards and signage for your events, so every table looks finished.</p>
+  
 </div></section>
+<section class="b-white strip" aria-label="Examples of our work">
+  <div class="marquee"><div class="track"><button type="button" data-open="annecas"><img data-img="ac13" alt="Wedding identity"><span>Wedding identity</span></button><button type="button" data-open="miu"><img data-img="u_plate" alt="Brand dinner"><span>Brand dinner</span></button><button type="button" data-open="xmas"><img data-img="m_match" alt="Christmas table"><span>Christmas table</span></button><button type="button" data-open="wonder"><img data-img="bp02" alt="Birthday"><span>Birthday</span></button><button type="button" data-open="ganni"><img data-img="g_fan" alt="Collection card"><span>Collection card</span></button><button type="button" data-open="pandora"><img data-img="p_black" alt="Launch card"><span>Launch card</span></button><button type="button" data-open="annecas"><img data-img="ac02" alt="Wedding signage"><span>Wedding signage</span></button><button type="button" data-open="miu"><img data-img="u_flowers" alt="Place cards"><span>Place cards</span></button><button type="button" data-open="xmas"><img data-img="m_env" alt="Named envelopes"><span>Named envelopes</span></button><button type="button" data-open="annecas"><img data-img="wed_card" alt="Place cards"><span>Place cards</span></button><span class="dup" aria-hidden="true"><button type="button" data-open="annecas" tabindex="-1"><img data-img="ac13" alt=""><span>Wedding identity</span></button><button type="button" data-open="miu" tabindex="-1"><img data-img="u_plate" alt=""><span>Brand dinner</span></button><button type="button" data-open="xmas" tabindex="-1"><img data-img="m_match" alt=""><span>Christmas table</span></button><button type="button" data-open="wonder" tabindex="-1"><img data-img="bp02" alt=""><span>Birthday</span></button><button type="button" data-open="ganni" tabindex="-1"><img data-img="g_fan" alt=""><span>Collection card</span></button><button type="button" data-open="pandora" tabindex="-1"><img data-img="p_black" alt=""><span>Launch card</span></button><button type="button" data-open="annecas" tabindex="-1"><img data-img="ac02" alt=""><span>Wedding signage</span></button><button type="button" data-open="miu" tabindex="-1"><img data-img="u_flowers" alt=""><span>Place cards</span></button><button type="button" data-open="xmas" tabindex="-1"><img data-img="m_env" alt=""><span>Named envelopes</span></button><button type="button" data-open="annecas" tabindex="-1"><img data-img="wed_card" alt=""><span>Place cards</span></button></span></div></div>
+</section>
 
 <section class="b-white"><div class="wrap">
   <p class="label">What we make</p>
@@ -327,7 +341,7 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--muted);display:flex;justif
 })();
 </script>
 <script>
-var IMG={"wed_card": "assets/wed_card.jpg", "p_video_still": "assets/p_video_still.jpg", "m_env": "assets/m_env.jpg", "u_flowers": "assets/u_flowers.jpg", "m_match": "assets/m_match.jpg", "u_invite": "assets/u_invite.jpg", "u_plate": "assets/u_plate.jpg", "m_plate": "assets/m_plate.jpg", "u_table": "assets/u_table.jpg", "m_card": "assets/m_card.jpg", "g_fan": "assets/g_fan.jpg", "m_stack": "assets/m_stack.jpg", "ac01": "https://daysign.studio/images/anne-cas-wedding-stationery-01.webp", "ac02": "https://daysign.studio/images/anne-cas-wedding-stationery-02.webp", "ac10": "https://daysign.studio/images/anne-cas-wedding-stationery-10.webp", "ac11": "https://daysign.studio/images/anne-cas-wedding-stationery-11.webp", "ac13": "https://daysign.studio/images/anne-cas-wedding-stationery-13.webp", "bp01": "https://daysign.studio/images/birthday-invitation-poster-01.webp", "bp02": "https://daysign.studio/images/birthday-invitation-poster-02.webp", "bp03": "https://daysign.studio/images/birthday-invitation-poster-03.webp", "bp04": "https://daysign.studio/images/birthday-invitation-poster-04.webp", "g_process_still": "assets/g_process_still.jpg", "p_black": "assets/p_black.jpg", "g_mat": "assets/g_mat.jpg", "p_reel_still": "assets/p_reel_still.jpg"};
+var IMG={"wed_card": "assets/wed_card.jpg", "p_video_still": "assets/p_video_still.jpg", "m_env": "assets/m_env.jpg", "u_flowers": "assets/u_flowers.jpg", "m_match": "assets/m_match.jpg", "u_invite": "assets/u_invite.jpg", "u_plate": "assets/u_plate.jpg", "m_plate": "assets/m_plate.jpg", "u_table": "assets/u_table.jpg", "m_card": "assets/m_card.jpg", "g_fan": "assets/g_fan.jpg", "m_stack": "assets/m_stack.jpg", "ac01": "/images/anne-cas-wedding-stationery-01.webp", "ac02": "/images/anne-cas-wedding-stationery-02.webp", "ac10": "/images/anne-cas-wedding-stationery-10.webp", "ac11": "/images/anne-cas-wedding-stationery-11.webp", "ac13": "/images/anne-cas-wedding-stationery-13.webp", "bp01": "/images/birthday-invitation-poster-01.webp", "bp02": "/images/birthday-invitation-poster-02.webp", "bp03": "/images/birthday-invitation-poster-03.webp", "bp04": "/images/birthday-invitation-poster-04.webp", "g_process_still": "assets/g_process_still.jpg", "p_black": "assets/p_black.jpg", "g_mat": "assets/g_mat.jpg", "p_reel_still": "assets/p_reel_still.jpg"};
 var P=[
 {id:"annecas",title:"Anne & Cas, wedding identity",tag:"Wedding · Client project",images:["ac13","wed_card","ac02","ac01","ac10","ac11"],summary:"A full day-of identity for Anne & Cas's wedding at the Red House, built around a hand-drawn signage system that guided guests from ceremony to cake.",made:["A bilingual welcome schedule in Danish and English","Striped directional signs for the ceremony and the bar","A seating chart with a hand-drawn table map","Menus, programmes, envelopes and handwritten place cards","A cake-table backdrop that doubles as a dessert menu"],how:"Every touchpoint got its own hand-lettered illustration. The palette of red, green and blue on cream echoed the striped tents and checkered tablecloths of the reception, so the print felt like part of the party rather than instructions pinned to it.",credits:"Wedding identity and illustration: Daysign \u00b7 2026"},
 {id:"wonder",title:"8th Wonder of the World, birthday",tag:"Birthday · Client project",images:["bp02","bp01","bp03","bp04"],summary:"A travel-themed birthday where one invitation poster became the look of the whole party.",made:["An invitation poster built around a vintage suitcase","An A-frame sign at the party entrance","Matching luggage tags","Print pieces for the party table, in the same travel theme"],how:"The suitcase became the layout: the handle holds the party details, stickers and tags carry the dress code and schedule. Printed at poster size, so it hung as decoration on the day instead of living in an inbox.",credits:"Invitation and party design: Daysign \u00b7 2026"},
@@ -362,6 +376,9 @@ var P=[
     if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
     document.getElementById('pm-close').focus();
   }
+  window.dsOpen=function(id,btn){var p=P.find(function(x){return x.id===id;});if(p){opener=btn||null;open(p);}};
+  [].forEach.call(document.querySelectorAll('[data-img]'),function(im){im.src=IMG[im.getAttribute('data-img')];});
+  [].forEach.call(document.querySelectorAll('[data-open]'),function(b){b.addEventListener('click',function(){window.dsOpen(b.getAttribute('data-open'),b);});});
   function close(){dlg.close?dlg.close():dlg.removeAttribute('open');}
   document.getElementById('pm-close').addEventListener('click',close);
   dlg.addEventListener('click',function(e){if(e.target===dlg)close();});
